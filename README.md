@@ -1,14 +1,4 @@
-﻿🏢 Minimal ERP System
+Minimal ERP System
 
-A lightweight ERP solution built with 100% Java ☕.
-
-👥 Manage customers with ease
-
-📦 Handle orders efficiently
-
-🧾 Generate & print invoices/receipts
-
-📊 Sleek dashboard with useful insights
-
-⚡ Packed with essential features in a minimal design
-
+A lightweight, fast ERP built entirely in Java, designed to simplify daily business operations.
+Easily manage customers, track and process orders, generate and print professional invoices/receipts, and monitor performance through a clean dashboard with real-time insights. Comes with all essential ERP tools in a minimal, user-friendly design—focused on speed, clarity, and productivity.
